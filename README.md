@@ -23,6 +23,13 @@ flowchart LR
     A --> B[Power BI dashboard design]
 ```
 
+## Explore the project
+- [Open in Google Colab](https://colab.research.google.com/github/thodoan0208/sfa-rtm-field-execution-analytics/blob/main/notebooks/learning.ipynb) — run all cells to reproduce the synthetic pipeline.
+- [Interactive dashboard (HTML source)](results/dashboard.html) — download and open in a browser locally to filter by region. GitHub displays HTML source, not a published website.
+- [Power BI build guide](powerbi/DAX_and_model.md) — DAX and relationships; not a deployed report.
+- [Vietnamese learning guide](docs/LEARNING_GUIDE_VI.md)
+- [Operations and UAT runbook](docs/SFA_OPERATIONS_RUNBOOK.md)
+
 ## Reproduce
 Python 3.10+; from project root:
 ```bash
