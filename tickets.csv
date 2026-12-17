@@ -1,0 +1,4 @@
+ticket_id,category,priority,status,owner,issue
+T001,Access,High,Open,SFA support,SR cannot log in
+T002,Master data,High,In progress,RTM,Duplicate outlet in upload
+T003,Integration,High,Open,Vendor,Missing order in DMS

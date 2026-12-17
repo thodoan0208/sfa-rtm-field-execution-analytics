@@ -1,0 +1,7 @@
+test,result
+Unique approved outlet IDs,PASS
+No order captured without completed visit,PASS
+Order lines sum to header,PASS
+Staging flags duplicate and invalid route,PASS
+Reconciliation detects missing and mismatched orders,PASS
+Visit compliance is bounded,PASS

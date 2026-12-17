@@ -1,0 +1,13 @@
+region,distributor,route,sr,planned_visits,completed_visits,productive_calls,visit_compliance_pct,strike_rate_pct,call_productivity_pct,active_outlets,assigned_outlets
+North,D01,R01,SR01,140,132,89,94.29,67.42,63.57,10,10
+North,D01,R02,SR02,140,128,96,91.43,75.0,68.57,10,10
+North,D02,R03,SR03,140,129,88,92.14,68.22,62.86,10,10
+North,D02,R04,SR04,140,131,99,93.57,75.57,70.71,10,10
+Central,D03,R05,SR05,140,126,92,90.0,73.02,65.71,10,10
+Central,D03,R06,SR06,140,131,94,93.57,71.76,67.14,10,10
+Central,D04,R07,SR07,140,125,97,89.29,77.6,69.29,10,10
+Central,D04,R08,SR08,140,131,102,93.57,77.86,72.86,10,10
+South,D05,R09,SR09,140,128,96,91.43,75.0,68.57,10,10
+South,D05,R10,SR10,140,131,92,93.57,70.23,65.71,10,10
+South,D06,R11,SR11,140,133,97,95.0,72.93,69.29,10,10
+South,D06,R12,SR12,140,98,57,70.0,58.16,40.71,10,10
